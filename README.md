@@ -45,9 +45,9 @@
 <div align="center">
   <a href="https://github.com/vibedevlab-vdl/gearkita-ecommerce">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/apple-gearkita-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/apple-gearkita-light.svg" />
-      <img alt="GearKita — Rental, Shop & Service E-Commerce Platform" src="./assets/apple-gearkita-dark.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/apple-gearkita-card-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/apple-gearkita-card-light.svg" />
+      <img alt="GearKita — Rental, Shop & Service E-Commerce Platform" src="./assets/apple-gearkita-card-dark.svg" width="100%" />
     </picture>
   </a>
 </div>
@@ -57,9 +57,9 @@
 <div align="center">
   <a href="https://github.com/vibedevlab-vdl/vibe-converter">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/apple-vibeconverter-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/apple-vibeconverter-light.svg" />
-      <img alt="Vibe Converter — Universal File Conversion Platform" src="./assets/apple-vibeconverter-dark.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/apple-vibeconverter-card-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/apple-vibeconverter-card-light.svg" />
+      <img alt="Vibe Converter — Universal File Conversion Platform" src="./assets/apple-vibeconverter-card-dark.svg" width="100%" />
     </picture>
   </a>
 </div>
