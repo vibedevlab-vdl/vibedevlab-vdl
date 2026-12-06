@@ -42,6 +42,31 @@
 
 <br />
 
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/vibedevlab-vdl/gearkita-ecommerce">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/apple-gearkita-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/apple-gearkita-light.svg" />
+          <img alt="GearKita — Rental, Shop & Service E-Commerce Platform" src="./assets/apple-gearkita-dark.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/vibedevlab-vdl/vibe-converter">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/apple-vibeconverter-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/apple-vibeconverter-light.svg" />
+          <img alt="Vibe Converter — Universal File Conversion Platform" src="./assets/apple-vibeconverter-dark.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br />
+
 <div align="center">
   <a href="https://github.com/vibedevlab-vdl/hermes-agent-mac-intel">
     <picture>
@@ -79,7 +104,8 @@
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
   <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=FFFFFF" alt="React" />
   <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=FFFFFF" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=FFFFFF" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=FFFFFF" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=FFFFFF" alt="PostgreSQL" />
   <br />
   <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge" alt="Cursor" />
   <img src="https://img.shields.io/badge/VS_Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=FFFFFF" alt="VS Code" />
@@ -96,5 +122,5 @@
 ---
 
 <div align="center">
-  <sub><strong>VibeLab</strong> &nbsp;·&nbsp; Make something with AI &nbsp;·&nbsp; <a href="https://github.com/vibedevlab-vdl/ai-pulse-mac">ai-pulse-mac</a> &nbsp;·&nbsp; <a href="https://github.com/vibedevlab-vdl/route-tech">route-tech</a> &nbsp;·&nbsp; <a href="https://github.com/vibedevlab-vdl/hermes-agent-mac-intel">hermes-agent-mac-intel</a></sub>
+  <sub><strong>VibeLab</strong> &nbsp;·&nbsp; Make something with AI &nbsp;·&nbsp; <a href="https://github.com/vibedevlab-vdl/ai-pulse-mac">ai-pulse-mac</a> &nbsp;·&nbsp; <a href="https://github.com/vibedevlab-vdl/route-tech">route-tech</a> &nbsp;·&nbsp; <a href="https://github.com/vibedevlab-vdl/gearkita-ecommerce">gearkita-ecommerce</a> &nbsp;·&nbsp; <a href="https://github.com/vibedevlab-vdl/vibe-converter">vibe-converter</a> &nbsp;·&nbsp; <a href="https://github.com/vibedevlab-vdl/hermes-agent-mac-intel">hermes-agent-mac-intel</a></sub>
 </div>
