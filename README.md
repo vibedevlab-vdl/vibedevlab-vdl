@@ -31,6 +31,18 @@
 <br />
 
 <div align="center">
+  <a href="https://github.com/vibedevlab-vdl/route-tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/apple-routetech-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/apple-routetech-light.svg" />
+      <img alt="RouteTech — 2D/3D AV & Network Routing Planner (PHP + MySQL/XAMPP)" src="./assets/apple-routetech-dark.svg" width="100%" />
+    </picture>
+  </a>
+</div>
+
+<br />
+
+<div align="center">
   <a href="https://github.com/vibedevlab-vdl/hermes-agent-mac-intel">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/apple-hermes-dark.svg" />
@@ -62,12 +74,12 @@
   <br /><br />
   <img src="https://img.shields.io/badge/Swift-000000?style=for-the-badge&logo=swift&logoColor=FFFFFF" alt="Swift" />
   <img src="https://img.shields.io/badge/SwiftUI-000000?style=for-the-badge&logo=apple&logoColor=FFFFFF" alt="SwiftUI" />
+  <img src="https://img.shields.io/badge/PHP-000000?style=for-the-badge&logo=php&logoColor=FFFFFF" alt="PHP" />
+  <img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=FFFFFF" alt="MySQL" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
   <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=FFFFFF" alt="React" />
   <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=FFFFFF" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=FFFFFF" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF" alt="Node.js" />
-  <img src="https://img.shields.io/badge/SQLite-000000?style=for-the-badge&logo=sqlite&logoColor=FFFFFF" alt="SQLite" />
   <br />
   <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge" alt="Cursor" />
   <img src="https://img.shields.io/badge/VS_Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=FFFFFF" alt="VS Code" />
@@ -84,5 +96,5 @@
 ---
 
 <div align="center">
-  <sub><strong>VibeLab</strong> &nbsp;·&nbsp; Make something with AI &nbsp;·&nbsp; <a href="https://github.com/vibedevlab-vdl/ai-pulse-mac">ai-pulse-mac</a> &nbsp;·&nbsp; <a href="https://github.com/vibedevlab-vdl/hermes-agent-mac-intel">hermes-agent-mac-intel</a></sub>
+  <sub><strong>VibeLab</strong> &nbsp;·&nbsp; Make something with AI &nbsp;·&nbsp; <a href="https://github.com/vibedevlab-vdl/ai-pulse-mac">ai-pulse-mac</a> &nbsp;·&nbsp; <a href="https://github.com/vibedevlab-vdl/route-tech">route-tech</a> &nbsp;·&nbsp; <a href="https://github.com/vibedevlab-vdl/hermes-agent-mac-intel">hermes-agent-mac-intel</a></sub>
 </div>
