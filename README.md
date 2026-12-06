@@ -12,7 +12,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/apple-bento-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/apple-bento-light.svg" />
-    <img alt="VibeLab — Native macOS, Websites & Platforms, Local-First AI, Work History" src="./assets/apple-bento-dark.svg" width="100%" />
+    <img alt="VibeLab — Native macOS, Websites & Design, Mac Workstation, Daily AI Stack" src="./assets/apple-bento-dark.svg" width="100%" />
   </picture>
 </div>
 
@@ -43,21 +43,40 @@
 <br />
 
 <div align="center">
-  <sub><strong>Stack</strong></sub>
+  <sub><strong>Daily AI &amp; Agents</strong></sub>
+  <br /><br />
+  <img src="https://img.shields.io/badge/Antigravity-000000?style=for-the-badge&logo=google&logoColor=FFFFFF" alt="Antigravity" />
+  <img src="https://img.shields.io/badge/Gemini-000000?style=for-the-badge&logo=googlegemini&logoColor=FFFFFF" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Codex_%2F_GPT-000000?style=for-the-badge&logo=openai&logoColor=FFFFFF" alt="Codex / GPT" />
+  <img src="https://img.shields.io/badge/NVIDIA_NIM-000000?style=for-the-badge&logo=nvidia&logoColor=FFFFFF" alt="NVIDIA NIM" />
+  <img src="https://img.shields.io/badge/DeepSeek-000000?style=for-the-badge&logo=deepseek&logoColor=FFFFFF" alt="DeepSeek" />
+  <img src="https://img.shields.io/badge/Z.ai-000000?style=for-the-badge" alt="Z.ai" />
+  <img src="https://img.shields.io/badge/Claude-000000?style=for-the-badge&logo=anthropic&logoColor=FFFFFF" alt="Claude" />
+  <img src="https://img.shields.io/badge/OpenCode-000000?style=for-the-badge" alt="OpenCode" />
+</div>
+
+<br />
+
+<div align="center">
+  <sub><strong>Development &amp; Tools on Mac</strong></sub>
   <br /><br />
   <img src="https://img.shields.io/badge/Swift-000000?style=for-the-badge&logo=swift&logoColor=FFFFFF" alt="Swift" />
   <img src="https://img.shields.io/badge/SwiftUI-000000?style=for-the-badge&logo=apple&logoColor=FFFFFF" alt="SwiftUI" />
-  <img src="https://img.shields.io/badge/WidgetKit-000000?style=for-the-badge&logo=apple&logoColor=FFFFFF" alt="WidgetKit" />
-  <img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=FFFFFF" alt="macOS" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
   <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=FFFFFF" alt="React" />
-  <br />
   <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=FFFFFF" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=FFFFFF" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=FFFFFF" alt="Three.js" />
-  <img src="https://img.shields.io/badge/Prisma-000000?style=for-the-badge&logo=prisma&logoColor=FFFFFF" alt="Prisma" />
   <img src="https://img.shields.io/badge/SQLite-000000?style=for-the-badge&logo=sqlite&logoColor=FFFFFF" alt="SQLite" />
+  <br />
+  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge" alt="Cursor" />
+  <img src="https://img.shields.io/badge/VS_Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=FFFFFF" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=FFFFFF" alt="Docker" />
+  <img src="https://img.shields.io/badge/Figma-000000?style=for-the-badge&logo=figma&logoColor=FFFFFF" alt="Figma" />
+  <img src="https://img.shields.io/badge/Adobe_CC-000000?style=for-the-badge&logo=adobe&logoColor=FFFFFF" alt="Adobe Creative Cloud" />
+  <img src="https://img.shields.io/badge/DaVinci_Resolve-000000?style=for-the-badge&logo=davinciresolve&logoColor=FFFFFF" alt="DaVinci Resolve" />
+  <img src="https://img.shields.io/badge/Blender-000000?style=for-the-badge&logo=blender&logoColor=FFFFFF" alt="Blender" />
+  <img src="https://img.shields.io/badge/Wireshark-000000?style=for-the-badge&logo=wireshark&logoColor=FFFFFF" alt="Wireshark" />
 </div>
 
 <br />
