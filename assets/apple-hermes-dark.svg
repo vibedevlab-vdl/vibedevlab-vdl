@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
+  <defs>
+    <linearGradient id="hermesAi_dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="50%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+    <radialGradient id="hermesGlow_dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(940 150) scale(280 150)">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="hermesClip_dark">
+      <rect x="1" y="1" width="1198" height="298" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#hermesClip_dark)">
+    <rect x="1" y="1" width="1198" height="298" rx="28" fill="#0C0C0E"/>
+    <rect x="1" y="1" width="1198" height="298" fill="url(#hermesGlow_dark)"/>
+
+    <text x="56" y="64" fill="url(#hermesAi_dark)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.8">PRE-COMPILED RELEASE  ·  MACOS INTEL (X86_64)</text>
+    <text x="56" y="112" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-1.1">Hermes Agent for Mac Intel</text>
+    <text x="56" y="152" fill="#A1A1A6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">Ready-to-install desktop .dmg compiled from NousResearch/hermes-agent</text>
+    <text x="56" y="176" fill="#A1A1A6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">(commit f7c9305) specifically for Intel-based Macs.</text>
+
+    <rect x="56" y="212" width="252" height="44" rx="22" fill="#FFFFFF"/>
+    <text x="182" y="239.5" text-anchor="middle" fill="#000000" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600">Download mac_intel .dmg  &#x203A;</text>
+
+    <text x="330" y="239" fill="#A1A1A6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="500">x86_64  ·  DMG Release  ·  SHA-256 Verified</text>
+
+    <!-- Right Installer Spec Card -->
+    <g transform="translate(740, 44)">
+      <rect width="404" height="212" rx="22" fill="#141416" stroke="rgba(255,255,255,0.10)" stroke-width="1.2"/>
+      <text x="24" y="38" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">HermesBundled-0.0.0-mac-x64.dmg</text>
+      <text x="24" y="60" fill="#A1A1A6" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Arch: Mach-O 64-bit x86_64 (Intel)</text>
+
+      <rect x="24" y="80" width="356" height="52" rx="12" fill="#1D1D20" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
+      <text x="38" y="102" fill="#A1A1A6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.4">UPSTREAM SOURCE</text>
+      <text x="38" y="121" fill="#FFFFFF" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">NousResearch/hermes-agent @ f7c9305</text>
+
+      <rect x="24" y="144" width="356" height="44" rx="12" fill="#1D1D20" stroke="url(#hermesAi_dark)" stroke-width="1"/>
+      <text x="38" y="170" fill="#FFFFFF" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">$ xattr -cr "/Applications/Hermes Agent.app"</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="298" rx="28" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+</svg>
