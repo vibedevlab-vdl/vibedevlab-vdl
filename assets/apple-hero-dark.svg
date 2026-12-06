@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none">
+  <defs>
+    <radialGradient id="aiAura1_dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(460 110) rotate(12) scale(360 180)">
+      <stop offset="0%" stop-color="#2997FF" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#2997FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aiAura2_dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(740 120) rotate(-14) scale(340 180)">
+      <stop offset="0%" stop-color="#BF5AF2" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#BF5AF2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aiAura3_dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 280) scale(380 140)">
+      <stop offset="0%" stop-color="#FF375F" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FF375F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="appleAiText_dark" x1="360" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A84FF"/>
+      <stop offset="50%" stop-color="#BF5AF2"/>
+      <stop offset="100%" stop-color="#FF375F"/>
+    </linearGradient>
+    <clipPath id="heroClip_dark">
+      <rect x="1" y="1" width="1198" height="358" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#heroClip_dark)">
+    <rect x="1" y="1" width="1198" height="358" rx="28" fill="#0A0A0C"/>
+    <rect x="1" y="1" width="1198" height="358" fill="url(#aiAura1_dark)"/>
+    <rect x="1" y="1" width="1198" height="358" fill="url(#aiAura2_dark)"/>
+    <rect x="1" y="1" width="1198" height="358" fill="url(#aiAura3_dark)"/>
+
+    <!-- Subtle macOS Menu Bar strip -->
+    <rect x="0" y="0" width="1200" height="36" fill="rgba(28,28,30,0.82)"/>
+    <line x1="0" y1="36" x2="1200" y2="36" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+    <circle cx="24" cy="18" r="5" fill="#FF5F57"/>
+    <circle cx="42" cy="18" r="5" fill="#FEBC2E"/>
+    <circle cx="60" cy="18" r="5" fill="#28C840"/>
+    <text x="86" y="22" fill="#F5F5F7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">VibeLab</text>
+    <text x="154" y="22" fill="#86868B" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400">Projects</text>
+    <text x="218" y="22" fill="#86868B" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400">macOS</text>
+    <text x="276" y="22" fill="#86868B" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400">AI Tools</text>
+
+    <!-- Right status indicator in menu bar -->
+    <circle cx="1064" cy="18" r="3.5" fill="#30D158"/>
+    <text x="1076" y="22" fill="#86868B" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">@vibedevlab-vdl</text>
+
+    <!-- Eyebrow pill -->
+    <rect x="518" y="76" width="164" height="28" rx="14" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+    <text x="600" y="94.5" text-anchor="middle" fill="#86868B" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.4">INDEPENDENT AI LAB</text>
+
+    <!-- Centered Apple-style Hero Headline -->
+    <text x="600" y="176" text-anchor="middle" fill="#F5F5F7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="-2.4">VibeLab.</text>
+
+    <!-- Gradient Subheadline (Apple Intelligence style) -->
+    <text x="600" y="226" text-anchor="middle" fill="url(#appleAiText_dark)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="28" font-weight="600" letter-spacing="-0.5">Make something with AI.</text>
+
+    <!-- Supporting Copy -->
+    <text x="600" y="270" text-anchor="middle" fill="#86868B" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" letter-spacing="-0.1">Thoughtfully crafted native macOS utilities, AI telemetry, and local-first workflows.</text>
+
+    <!-- Subtle bottom spec strip -->
+    <text x="600" y="318" text-anchor="middle" fill="#86868B" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" opacity="0.85">Swift  ·  SwiftUI  ·  WidgetKit  ·  Local LLMs  ·  Developer Tools</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="358" rx="28" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+</svg>
