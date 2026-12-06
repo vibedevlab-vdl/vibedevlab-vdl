@@ -12,68 +12,62 @@
     </linearGradient>
   </defs>
 
-  <!-- Tile 1: Native macOS (Top Left Wide) -->
+  <!-- Tile 1: Native macOS & AI Tools (Top Left Wide) -->
   <rect x="1" y="1" width="708" height="203" rx="24" fill="#0C0C0E" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
-  <text x="36" y="48" fill="url(#bentoAi_dark)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.8">NATIVE MACOS</text>
-  <text x="36" y="90" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.8">Built with Swift &amp; SwiftUI.</text>
-  <text x="36" y="124" fill="#A1A1A6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">Menu Bar app, translucent floating desktop widget,</text>
-  <text x="36" y="148" fill="#A1A1A6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">and native WidgetKit extension for macOS 15+ (Sequoia).</text>
+  <text x="36" y="48" fill="url(#bentoAi_dark)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.8">NATIVE MACOS &amp; AI</text>
+  <text x="36" y="90" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.8">Built for macOS.</text>
+  <text x="36" y="124" fill="#A1A1A6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">Swift, SwiftUI &amp; WidgetKit utilities — plus custom Intel x86_64</text>
+  <text x="36" y="148" fill="#A1A1A6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">desktop builds and MCP integrations for AI workflows.</text>
 
-  <!-- Monochrome icon container + AI Accent pulse -->
   <g transform="translate(548, 44)">
     <rect width="116" height="116" rx="26" fill="#161618" stroke="rgba(255,255,255,0.12)" stroke-width="1.2"/>
     <path d="M26 60 L44 60 L54 36 L66 80 L76 50 L84 60 L92 60" stroke="url(#bentoAiDiag_dark)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
   </g>
 
-  <!-- Tile 2: Usage & Cost Tracking (Top Right) -->
+  <!-- Tile 2: Websites & Web Apps (Top Right) -->
   <rect x="729" y="1" width="470" height="203" rx="24" fill="#0C0C0E" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
-  <text x="765" y="48" fill="url(#bentoAi_dark)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.8">AI TELEMETRY</text>
-  <text x="765" y="90" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.8">Tokens &amp; Limits.</text>
-  <text x="765" y="124" fill="#A1A1A6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">Token usage, cache read/write, cost</text>
-  <text x="765" y="148" fill="#A1A1A6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">estimates, and rate-limit countdowns.</text>
+  <text x="765" y="48" fill="url(#bentoAi_dark)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.8">WEB DEVELOPMENT</text>
+  <text x="765" y="90" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.8">Websites &amp; Platforms.</text>
+  <text x="765" y="124" fill="#A1A1A6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">Company profiles, inventory dashboards,</text>
+  <text x="765" y="148" fill="#A1A1A6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">e-commerce concepts &amp; interactive 3D web.</text>
 
-  <!-- Minimal Monochrome + AI Ring -->
-  <g transform="translate(1086, 58)">
-    <circle cx="40" cy="40" r="34" stroke="#161618" stroke-width="6.5"/>
-    <circle cx="40" cy="40" r="34" stroke="url(#bentoAiDiag_dark)" stroke-width="6.5" stroke-linecap="round" stroke-dasharray="152 220" transform="rotate(-90 40 40)"/>
-    <circle cx="40" cy="40" r="22" stroke="#161618" stroke-width="5.5"/>
-    <circle cx="40" cy="40" r="22" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="5.5" stroke-linecap="round" stroke-dasharray="92 150" transform="rotate(-90 40 40)"/>
+  <!-- Minimal browser wireframe icon -->
+  <g transform="translate(1082, 54)">
+    <rect width="84" height="68" rx="14" fill="#161618" stroke="rgba(255,255,255,0.12)" stroke-width="1.2"/>
+    <line x1="12" y1="20" x2="72" y2="20" stroke="rgba(255,255,255,0.12)" stroke-width="1.2"/>
+    <circle cx="18" cy="12" r="2.5" fill="#A1A1A6"/>
+    <circle cx="26" cy="12" r="2.5" fill="#A1A1A6"/>
+    <rect x="14" y="30" width="32" height="8" rx="4" fill="url(#bentoAi_dark)"/>
+    <rect x="14" y="44" width="54" height="6" rx="3" fill="#A1A1A6" fill-opacity="0.45"/>
   </g>
 
-  <!-- Tile 3: 100% Local Privacy (Bottom Left) -->
+  <!-- Tile 3: Local-First AI & Security (Bottom Left) -->
   <rect x="1" y="224" width="470" height="203" rx="24" fill="#0C0C0E" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
-  <text x="36" y="271" fill="url(#bentoAi_dark)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.8">100% LOCAL</text>
-  <text x="36" y="313" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.8">Private by Design.</text>
-  <text x="36" y="347" fill="#A1A1A6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">Read-only local scanning. Tracks Ollama,</text>
-  <text x="36" y="371" fill="#A1A1A6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">LM Studio, VRAM, CPU, and RAM on Mac.</text>
+  <text x="36" y="271" fill="url(#bentoAi_dark)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.8">LOCAL-FIRST</text>
+  <text x="36" y="313" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.8">Private &amp; Fast.</text>
+  <text x="36" y="347" fill="#A1A1A6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">Local AI monitoring (Codex, Claude, Gemini,</text>
+  <text x="36" y="371" fill="#A1A1A6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">Ollama, LM Studio) &amp; WiFi security tools.</text>
 
-  <!-- Tile 4: Supported AI Tools (Bottom Right Wide) -->
+  <!-- Tile 4: Project History Pills (Bottom Right Wide) -->
   <rect x="491" y="224" width="708" height="203" rx="24" fill="#0C0C0E" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
-  <text x="527" y="271" fill="url(#bentoAi_dark)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.8">AUTO-DISCOVERY</text>
-  <text x="527" y="313" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.8">AI Tools Tracked.</text>
-  <text x="527" y="347" fill="#A1A1A6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">Detects local logs, SQLite sessions, and running AI processes on macOS.</text>
+  <text x="527" y="271" fill="url(#bentoAi_dark)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.8">WORK HISTORY</text>
+  <text x="527" y="313" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.8">Websites &amp; Builds.</text>
+  <text x="527" y="347" fill="#A1A1A6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">Real projects built across web platforms, macOS apps, and AI tooling.</text>
 
-  <!-- Monochrome Pills (Exact tools from ai-pulse-mac) -->
   <g transform="translate(527, 368)">
-    <rect x="0" y="0" width="90" height="30" rx="15" fill="#161618" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
-    <text x="45" y="19.5" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Codex CLI</text>
+    <rect x="0" y="0" width="114" height="30" rx="15" fill="#161618" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    <text x="57" y="19.5" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">PLN UP3 Palu</text>
 
-    <rect x="98" y="0" width="76" height="30" rx="15" fill="#161618" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
-    <text x="136" y="19.5" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Claude</text>
+    <rect x="122" y="0" width="106" height="30" rx="15" fill="#161618" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    <text x="175" y="19.5" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">NAMBASO.ID</text>
 
-    <rect x="182" y="0" width="76" height="30" rx="15" fill="#161618" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
-    <text x="220" y="19.5" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Gemini</text>
+    <rect x="236" y="0" width="110" height="30" rx="15" fill="#161618" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    <text x="291" y="19.5" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Starbucks UI</text>
 
-    <rect x="266" y="0" width="90" height="30" rx="15" fill="#161618" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
-    <text x="311" y="19.5" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">OpenCode</text>
+    <rect x="354" y="0" width="128" height="30" rx="15" fill="#161618" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    <text x="418" y="19.5" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Church Schedule</text>
 
-    <rect x="364" y="0" width="76" height="30" rx="15" fill="#161618" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
-    <text x="402" y="19.5" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Copilot</text>
-
-    <rect x="448" y="0" width="70" height="30" rx="15" fill="#161618" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
-    <text x="483" y="19.5" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Cursor</text>
-
-    <rect x="526" y="0" width="114" height="30" rx="15" fill="#161618" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
-    <text x="583" y="19.5" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Ollama · LM</text>
+    <rect x="490" y="0" width="106" height="30" rx="15" fill="#161618" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    <text x="543" y="19.5" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">WiFi Monitor</text>
   </g>
 </svg>
