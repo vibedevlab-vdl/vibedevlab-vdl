@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" fill="none">
+  <defs>
+    <linearGradient id="actLine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#58A6FF"/>
+      <stop offset="55%" stop-color="#A371F7"/>
+      <stop offset="100%" stop-color="#39D0D8"/>
+    </linearGradient>
+    <radialGradient id="actGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(930 110) scale(210 110)">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#2563EB" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0F1623" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="actClip">
+      <rect x="1" y="1" width="1198" height="198" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#actClip)">
+    <rect x="1" y="1" width="1198" height="198" rx="16" fill="#0F1623"/>
+    <rect x="1" y="1" width="1198" height="198" fill="url(#actGlow)"/>
+
+    <!-- Left: Activity Overview (Real verified info, zero fabricated counts) -->
+    <g transform="translate(32, 30)">
+      <path d="M0 10 L6 10 L9 3 L13 16 L17 7 L20 10 L26 10" stroke="#58A6FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text x="36" y="14" fill="#F0F6FC" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600">Activity overview</text>
+    </g>
+
+    <text x="32" y="84" fill="#8B949E" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Building &amp; sharing open-source software in</text>
+    <text x="32" y="114" fill="#58A6FF" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600">5 public repositories</text>
+    <text x="32" y="140" fill="#A371F7" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500">macOS Native  ·  Web Platforms  ·  AI Tooling</text>
+    <text x="32" y="166" fill="#39D0D8" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">Indonesia  ·  @vibedevlab-vdl</text>
+
+    <!-- Vertical Divider -->
+    <line x1="580" y1="36" x2="580" y2="164" stroke="#30363D" stroke-width="1"/>
+
+    <!-- Right: Atmospheric Horizon + Minimal Glowing Developer Emblem -->
+    <path d="M620 185 Q 760 135, 920 155 T 1200 135 L 1200 200 L 620 200 Z" fill="#0B1120" fill-opacity="0.85"/>
+
+    <!-- Glowing Minimalist Lab Flask + Orbit Constellation Silhouette -->
+    <g transform="translate(876, 36)">
+      <circle cx="54" cy="54" r="46" stroke="url(#actLine)" stroke-width="1.5" stroke-opacity="0.55" fill="#0D1117" fill-opacity="0.75"/>
+      <circle cx="54" cy="54" r="56" stroke="#58A6FF" stroke-width="0.9" stroke-opacity="0.25" stroke-dasharray="4 6" fill="none"/>
+      <path d="M44 28 H64 M48 28 V44 L34 68 C32 71.5 34.5 76 38.5 76 H69.5 C73.5 76 76 71.5 74 68 L60 44 V28" stroke="url(#actLine)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <path d="M40 60 H68" stroke="#39D0D8" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="48" cy="67" r="2.2" fill="#58A6FF"/>
+      <circle cx="59" cy="64" r="2.6" fill="#A371F7"/>
+    </g>
+
+    <text x="930" y="176" text-anchor="middle" fill="#C9D1D9" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Open source is better together.</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="198" rx="16" stroke="#30363D" stroke-width="1.5"/>
+</svg>
