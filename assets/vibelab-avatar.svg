@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="avBg" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#1A2238"/>
+      <stop offset="65%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#060911"/>
+    </radialGradient>
+    <linearGradient id="avRing" x1="40" y1="40" x2="472" y2="472" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58A6FF"/>
+      <stop offset="50%" stop-color="#A371F7"/>
+      <stop offset="100%" stop-color="#39D0D8"/>
+    </linearGradient>
+    <radialGradient id="avGlow" cx="50%" cy="42%" r="36%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="256" cy="256" r="248" fill="url(#avBg)" stroke="url(#avRing)" stroke-width="6"/>
+  <circle cx="256" cy="256" r="244" fill="url(#avGlow)"/>
+
+  <!-- Minimalist Lab Flask Symbol -->
+  <path d="M214 118 H298 M228 118 V192 L166 296 C158 310 168 328 184 328 H328 C344 328 354 310 346 296 L284 192 V118" stroke="#F0F6FC" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M188 264 H324" stroke="url(#avRing)" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="232" cy="294" r="9" fill="#58A6FF"/>
+  <circle cx="274" cy="286" r="11" fill="#A371F7"/>
+  <circle cx="254" cy="158" r="6" fill="#39D0D8"/>
+
+  <!-- Wordmark -->
+  <text x="256" y="400" text-anchor="middle" fill="#F0F6FC" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-1">VibeLab</text>
+</svg>
